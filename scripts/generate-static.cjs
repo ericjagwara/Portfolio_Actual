@@ -169,7 +169,7 @@ function injectContent({ title, description, url, content, jsonLd, lang }) {
           ${content}
         </article>
         <footer style="margin-top:48px;padding-top:24px;border-top:1px solid #1e222e;">
-          <p>&copy; ${new Date().getFullYear()} Jagwara Eric Ofuono &mdash; Kampala, Uganda</p>
+          <p>&copy; ${new Date().getFullYear()} Jagwara Eric Ofuono &mdash; Uganda</p>
         </footer>
       </div>
     </noscript>`;
@@ -225,12 +225,12 @@ const STATIC_PAGES = [
     description: 'Professional experience in AI engineering, embedded systems, freelance web development, cybersecurity consulting, and competitive machine learning.',
     contentHtml: `
       <h2>Professional Experience</h2>
-      <p>Eric Jagwara is a multidisciplinary AI and Embedded Systems Engineer based in Kampala, Uganda. His career spans artificial intelligence, machine learning, embedded systems, web development, cybersecurity consulting, and competitive data science on Zindi.</p>
+      <p>Eric Jagwara is a multidisciplinary AI and Embedded Systems Engineer based in Uganda. His career spans artificial intelligence, machine learning, embedded systems, web development, cybersecurity consulting, and competitive data science on Zindi.</p>
       <h3>Key Roles</h3>
       <ul>
         <li>AI and Embedded Systems Engineer</li>
         <li>Freelance Web Developer and UI/UX Designer</li>
-        <li>Cybersecurity Consultant at Solid Elf Security</li>
+        <li>Founder and Executive Director of Solid Elf</li>
         <li>Competitive Data Scientist on Zindi</li>
       </ul>
       <h3>Education</h3>

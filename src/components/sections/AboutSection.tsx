@@ -16,13 +16,13 @@ export function AboutSection() {
                 Who is <span style={{ color: C.accent }}>Eric Jagwara?</span>
               </h2>
               <p className="text-sm leading-relaxed mb-4" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
-                Jagwara Eric Ofuono commonly known as Eric Jagwara's path into technology began through engineering and hands-on experimentation.
+                Eric Jagwara is the Founder and Executive Director of Solid Elf and a multidisciplinary technology professional whose work spans artificial intelligence, embedded systems, cybersecurity, research, and digital design.
               </p>
               <p className="text-sm leading-relaxed mb-4" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
-                Originally trained in civil engineering, he had developed a strong foundation in technical design and systems thinking. But while providing support at Intellisys, a friend's startup in Uganda, he was introduced to embedded systems engineering and began working on integrating artificial intelligence into IoT systems. What started as simple technical support quickly evolved into a deeper commitment to building intelligent technologies.
+                His experience at IntelliSys Uganda includes developing AI-enabled embedded systems, IoT prototypes, and assistive technologies. A background in engineering informs his approach to technical design, systems thinking, and practical problem-solving.
               </p>
               <p className="text-sm leading-relaxed" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
-                After several years of hands-on work with embedded systems and hardware development, Eric explored various short courses until he eventually chose to go deeper with Bachelor of Science in Artificial Intelligence and Machine Learning at ISBAT University and from which onwards built on to further studies in tech and data. His engineering background continues to shape how he approaches complex problems, combining structural thinking with practical innovation.
+                His academic and professional work brings together artificial intelligence, machine learning, data science, and engineering. Through research, product development, technical training, and community leadership, he contributes to the application of technology across sectors.
               </p>
             </div>
             <FadeIn delay={0.1}>
@@ -90,7 +90,7 @@ export function AboutSection() {
                 Startups and Ecosystem
               </h3>
               <p className="text-sm leading-relaxed mb-4" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
-                Eric's entrepreneurial journey spans AI, cybersecurity, and open-source development. He co-founded Solid Elf Security and Data Research Lab.
+                Eric is the Founder and Executive Director of Solid Elf. His entrepreneurial work spans AI, cybersecurity, and open-source development.
               </p>
               <p className="text-sm leading-relaxed" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
                 At TechBuzz Hub, Eric has served as an AI mentor and product advisor, helping startups prototype intelligent systems, validate ideas, and build technically sound products. His approach blends technical depth with strategic thinking, supporting founders from concept to execution.

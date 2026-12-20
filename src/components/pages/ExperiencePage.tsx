@@ -12,6 +12,14 @@ export function ExperiencePage({ setPage }: ExperiencePageProps) {
 
   const jobs = [
     {
+      title: "Founder & Executive Director",
+      type: "Leadership",
+      org: "Solid Elf",
+      link: "https://www.solidelf.org",
+      period: "Present",
+      items: [],
+    },
+    {
       title: "Qualitative Analyst & Transcriber",
       type: "Volunteer",
       org: "Cashin Project, Roskilde Universitet",
@@ -78,7 +86,7 @@ export function ExperiencePage({ setPage }: ExperiencePageProps) {
     {
       title: "Research & Innovation Consultant",
       period: "2022 – Present",
-      desc: "Independent consulting across data science, artificial intelligence, and civil engineering domains. Research design, data analysis, technical writing, and feasibility studies for academic and industry clients. Civil engineering consultancy including structural design, architectural planning, and project documentation.",
+      desc: "Independent consulting in data science, artificial intelligence, and engineering. Services include research design, data analysis, technical writing, feasibility studies, structural design, architectural planning, and project documentation for academic and industry clients.",
       sites: null,
       tags: ["Data Science", "AI Research", "Civil Engineering", "Structural Design", "Technical Writing", "Feasibility Studies"],
     },
@@ -93,7 +101,7 @@ export function ExperiencePage({ setPage }: ExperiencePageProps) {
 
   const edu = [
     ["MPH Epidemiology & Biostatistics", "ISBAT University", "Enrolled"],
-    ["BSc AI & ML (2nd Class Upper)", "ISBAT University", "2025"],
+    ["BSc AI & ML", "ISBAT University", "2025"],
     ["BEng. Civil Engineering", "Ndejje University", ""],
   ];
 
@@ -154,7 +162,7 @@ export function ExperiencePage({ setPage }: ExperiencePageProps) {
     <section className="min-h-screen py-24 px-6">
       <SEO {...PAGE_SEO.experience} />
       <div className="max-w-6xl mx-auto">
-        <SH title="Experience & Education" sub="A blend of AI engineering, civil engineering, design, and community leadership" />
+        <SH title="Experience & Education" sub="Professional experience across AI, engineering, research, design, and community leadership" />
 
         <div className="grid md:grid-cols-3 gap-7 mb-10">
           {/* Timeline */}

@@ -7,7 +7,7 @@ interface FooterProps {
 
 export function Footer({ setPage }: FooterProps) {
   const contacts = [
-    { id: "email", icon: "✉", label: "ericjagwara@gmail.com", href: "mailto:ericjagwara@gmail.com" },
+    { id: "linkedin-contact", icon: "✉", label: "Connect on LinkedIn", href: "https://linkedin.com/in/ericjagwara" },
   ];
 
   const profiles = [
@@ -53,12 +53,14 @@ export function Footer({ setPage }: FooterProps) {
               Jagwara Eric Ofuono
             </div>
             <div className="text-sm mb-4" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
-              Kampala, Uganda
+              Uganda
             </div>
             {contacts.map((c) => (
               <a
                 key={c.id}
                 href={c.href}
+                target="_blank"
+                rel="noreferrer"
                 className="flex items-center gap-2 text-xs mb-2 hover:opacity-80 transition-opacity"
                 style={{ color: C.text, fontFamily: "'Inter',sans-serif", textDecoration: "none" }}
               >
@@ -137,7 +139,7 @@ export function Footer({ setPage }: FooterProps) {
 
         <div className="border-t pt-5 text-center" style={{ borderColor: C.border }}>
           <span className="text-xs" style={{ color: C.muted, fontFamily: "'Inter',sans-serif" }}>
-            © {new Date().getFullYear()} Jagwara Eric Ofuono · Kampala, Uganda
+            © {new Date().getFullYear()} Jagwara Eric Ofuono · Uganda
           </span>
         </div>
       </div>

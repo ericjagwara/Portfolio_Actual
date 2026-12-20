@@ -41,7 +41,7 @@ export function HeroSection() {
             className="text-sm sm:text-base md:text-lg max-w-2xl mb-9 leading-relaxed"
             style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}
           >
-            Multidisciplinary Researcher, AI and Embedded Systems engineer, Visual and motion designer and community builder who enjoys building technology with people and for people by combining code, design, and local context. Beyond tech, I love creating in many forms, from visual design to paintings and crafts.
+            Founder and Executive Director of Solid Elf, multidisciplinary researcher, AI and embedded systems engineer, visual and motion designer, and community builder. My work brings together intelligent systems, research, design, and technology communities to develop practical solutions for real-world challenges.
           </p>
         </FadeIn>
         <FadeIn delay={0.24}>

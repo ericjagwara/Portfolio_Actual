@@ -33,7 +33,7 @@ export function TestimonialsSection({ setPage }: TestimonialsSectionProps) {
     },
     {
       id: "jonathan-kewaza",
-      quote: "Throughout our professional and personal relationship, I've had the privilege of witnessing Eric's expertise in various technical domains. I've been particularly impressed by his proficiency not only in data analysis but also in robotics, IoTs, and web development. Eric's seamless navigation across these diverse areas highlights his versatility and mastery in the evolving tech landscape.",
+      quote: "I've been particularly impressed by his proficiency not only in data analysis but also in robotics, IoTs, and web development. Eric's seamless navigation across these diverse areas highlights his versatility and mastery in the evolving tech landscape.",
       name: "Jonathan Kewaza",
       title: "Civil/Structural Engineer",
       org: "Hamit Structures Ltd",

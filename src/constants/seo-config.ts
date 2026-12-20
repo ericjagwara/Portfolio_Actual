@@ -7,7 +7,7 @@ const BASE_URL = "https://ericjagwara.online";
 export const PAGE_SEO = {
   home: {
     title: undefined, // Uses default from index.html
-    description: "Eric Jagwara — AI & Embedded Systems Engineer, Researcher, and Community Builder. Specializing in machine learning, IoT, cybersecurity, and responsible AI. Available for consulting, speaking, and collaboration worldwide.",
+    description: "Eric Jagwara — Founder and Executive Director of Solid Elf, AI & Embedded Systems Engineer, Researcher, and Community Builder. Specializing in machine learning, IoT, cybersecurity, and responsible AI. Available for consulting, speaking, and collaboration worldwide.",
     path: "/",
     pageType: "ProfilePage" as const,
     breadcrumb: [

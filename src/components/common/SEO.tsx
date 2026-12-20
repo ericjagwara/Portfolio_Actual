@@ -11,7 +11,7 @@ interface SEOProps {
 
 const BASE_URL = "https://ericjagwara.online";
 const DEFAULT_TITLE = "Eric Jagwara: AI & Embedded Systems Engineer | Researcher | Community Builder";
-const DEFAULT_DESCRIPTION = "AI & Embedded Systems Engineer, Researcher, and Community Builder. Specializing in machine learning, IoT, cybersecurity, and responsible AI. Available for consulting, speaking, and collaboration worldwide.";
+const DEFAULT_DESCRIPTION = "Founder and Executive Director of Solid Elf. AI & Embedded Systems Engineer, Researcher, and Community Builder. Specializing in machine learning, IoT, cybersecurity, and responsible AI. Available for consulting, speaking, and collaboration worldwide.";
 
 export function SEO({ 
   title, 

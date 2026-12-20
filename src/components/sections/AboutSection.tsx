@@ -16,7 +16,7 @@ export function AboutSection() {
                 Who is <span style={{ color: C.accent }}>Eric Jagwara?</span>
               </h2>
               <p className="text-sm leading-relaxed mb-4" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
-                Eric Jagwara is the Founder and Executive Director of Solid Elf and a multidisciplinary technology professional whose work spans artificial intelligence, embedded systems, cybersecurity, research, and digital design.
+                Eric Jagwara is an AI and machine learning engineer, embedded systems and IoT developer, cybersecurity consultant, web and application developer, researcher, designer, and technology entrepreneur. His practice includes predictive modelling, device prototyping, security auditing, data analysis, UI/UX, branding, and motion graphics.
               </p>
               <p className="text-sm leading-relaxed mb-4" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
                 His experience at IntelliSys Uganda includes developing AI-enabled embedded systems, IoT prototypes, and assistive technologies. A background in engineering informs his approach to technical design, systems thinking, and practical problem-solving.
@@ -90,7 +90,7 @@ export function AboutSection() {
                 Startups and Ecosystem
               </h3>
               <p className="text-sm leading-relaxed mb-4" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
-                Eric is the Founder and Executive Director of Solid Elf. His entrepreneurial work spans AI, cybersecurity, and open-source development.
+                Eric works across multiple startup ventures, including Solid Elf, where he serves as Founder and Executive Director. His entrepreneurial work spans AI, cybersecurity, and open-source development.
               </p>
               <p className="text-sm leading-relaxed" style={{ color: C.text, fontFamily: "'Inter',sans-serif" }}>
                 At TechBuzz Hub, Eric has served as an AI mentor and product advisor, helping startups prototype intelligent systems, validate ideas, and build technically sound products. His approach blends technical depth with strategic thinking, supporting founders from concept to execution.
